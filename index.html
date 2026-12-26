@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://zuhayz.github.io/">
+<script>
+(() => {
+  if (!location.search || location.protocol === "file:") return;
+  const url = new URL(location.href);
+  for (const key of ["source", "utm_source"]) {
+    for (const value of url.searchParams.getAll(key)) {
+      if (/^chatgpt(?:\.com)?$/i.test(value)) url.searchParams.delete(key, value);
+    }
+  }
+  if (url.href !== location.href) history.replaceState(history.state, "", url.href);
+})();
+</script>
 <title>Zuhayz Moiden | Data Analyst</title>
 <meta name="description" content="Explore the analytics work of Zuhayz Moiden, a Mumbai-based data analyst. Filter customer churn predictions, football match data and training logs, or download the Power BI reports.">
 <meta name="theme-color" content="#062c28"><link rel="preload" href="display.ttf" as="font" type="font/ttf" crossorigin>
