@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuhayz Moiden | Data Analyst</title>
+<meta name="description" content="Explore the analytics work of Zuhayz Moiden, a Mumbai-based data analyst. Filter customer churn predictions, football match data and training logs, or download the Power BI reports.">
+<meta name="theme-color" content="#062c28"><link rel="preload" href="display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="zuhayz.webp" as="image"><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="app.js"></script><script defer src="local.js"></script><script defer src="motion.js"></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 8H2v13h4zM4 2a2.3 2.3 0 1 0 .01 4.6A2.3 2.3 0 0 0 4 2M9 8v13h4v-7c0-3.8 5-4 5 .1V21h4v-8c0-7-7-6-9-3.4V8z"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.6" ry="9.6"/><path d="M2.5 12h19M4 7.1h16M4 16.9h16"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><rect x="2" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="2" width="8.5" height="8.5" rx="1.5"/><rect x="2" y="13.5" width="8.5" height="8.5" rx="1.5"/><rect x="13.5" y="13.5" width="8.5" height="8.5" rx="1.5"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+</defs></svg>
+<a href="#projects" class="skip">Skip to projects</a>
+<header><div class="wrap nav">
+<nav id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<a class="outlined" href="#contact">Contact me <svg><use href="#mail"/></svg></a>
+<button id="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
+</div></header>
+<main>
+<section id="home">
+<div class="wrap hero">
+<div class="intro">
+<div class="available"><i></i>Open to work</div>
+<h1>Zuhayz Moiden</h1>
+<div class="role">Data Analyst</div>
+<p>I’m an Applied Statistics and Data Analytics graduate. During my internship at SPJIMR, I used Python to automate data collection and built Power BI dashboards to track market trends.</p>
+<div class="actions"><a href="#projects" class="cta">View projects <svg viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></a><a href="https://www.linkedin.com/in/zuhayz30/" target="_blank" rel="noopener noreferrer"><svg><use href="#in"/></svg>LinkedIn</a></div>
+</div>
+<div class="composition">
+<div class="portrait">
+<img id="photo" src="zuhayz.webp" alt="Zuhayz Moiden wearing a black suit" fetchpriority="high">
+<canvas id="cloud" aria-hidden="true"></canvas>
+</div>
+</div>
+</div>
+<canvas id="terrain" aria-hidden="true"></canvas>
+<div class="wrap herofoot">
+<div class="place"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg>Mumbai, India <span id="clock"></span></div>
+<button id="view" aria-pressed="false" aria-label="Interactive data portrait"><svg viewBox="0 0 24 24" id="specks"></svg><span>View data portrait</span></button>
+<button id="motion"><svg viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></svg><span>Motion on</span></button>
+</div>
+</section>
+<section id="projects" class="wrap block">
+<div class="sectiontop"><h2>Selected <em>projects</em></h2>
+<div class="pills" id="projectFilters" role="group" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Power BI</button><button aria-pressed="false">Python</button><button aria-pressed="false">Research</button></div></div>
+<div id="cards"></div>
+</section>
+<section id="experience"><div class="wrap block split">
+<div><h2>Experience</h2><p>January – April 2026 &nbsp; · &nbsp; Mumbai, India</p></div>
+<div><h3>Data Analyst Intern</h3><p class="college">SP Jain Institute of Management and Research (SPJIMR)</p>
+<p>I worked on economic data tracking and legal research automation. I combined financial market data from multiple sources and cleaned over 1,000 rows with Python and Power Query.</p>
+<p>I built interactive Power BI reports to compare market indicators, including the SENSEX, India VIX and Brent crude. Automating data collection and reporting reduced the manual work involved in keeping the research up to date.</p>
+<button id="archive" class="textlink">Explore my legal data workflow <span>↗</span></button></div></div></section>
+<section id="skills"><div class="wrap block split"><div><h2>Skills <em>&amp; tools</em></h2></div>
+<div class="entries"><article><h3>Data preparation</h3><p>Excel, Power Query, SQL and Python for collecting, cleaning and combining data.</p></article>
+<article><h3>Statistical analysis</h3><p>Exploratory data analysis, correlation, feature engineering, logistic regression and random forests.</p></article>
+<article><h3>Business intelligence</h3><p>Power BI, DAX, Tableau and Excel for data visualization, KPI reporting and interactive dashboards.</p></article>
+<article><h3>Problem solving &amp; attention to detail</h3><p>I check definitions, compare predictions with actual outcomes and flag incomplete reporting periods before drawing conclusions.</p></article></div></div></section>
+<section id="education" class="wrap block split">
+<h2>Education</h2>
+<div class="entries"><article><h3>B.Sc. (Honours) in Applied Statistics &amp; Data Analytics</h3><p>Mithibai College of Arts, Chauhan Institute of Science<br>University of Mumbai &nbsp; · &nbsp; Mumbai &nbsp; · &nbsp; Completed 2026</p></article>
+<article><h3>HSC in Science <span>89.17%</span></h3><p>Smt. Chandibai Himathmal Mansukhani College<br>Maharashtra Board &nbsp; · &nbsp; Ulhasnagar</p></article>
+<article><h3>SSC <span>85.40%</span></h3><p>Fr. Agnel Multipurpose School and Junior College<br>Maharashtra Board &nbsp; · &nbsp; Ambernath</p></article></div></section>
+<section class="outside"><div class="wrap block">
+<h2>Outside <em>work</em></h2>
+<p>I’ve competed in district-level table tennis and still play football, where teamwork matters as much as individual skill. I also enjoy trekking and outdoor sports.</p>
+<p>Two of my projects grew out of those interests. I tracked my own gym sessions for a month and analysed every match of the 2022 FIFA World Cup.</p>
+</div></section>
+<footer id="contact"><div class="wrap block split"><div><h2>Get in <em>touch</em></h2><p>Open to data analyst and business intelligence roles.<br>Mumbai, India 421505</p></div>
+<div class="contacts">
+<a href="mailto:zuhayzyusuf59@gmail.com">zuhayzyusuf59@gmail.com <span>↗</span></a><a href="tel:+918551865374">+91 85518 65374 <span>↗</span></a><a href="https://www.linkedin.com/in/zuhayz30/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a></div>
+</div><div class="wrap end"><span>© 2026 Zuhayz Moiden</span><a href="#home">Back to top ↑</a></div></footer>
+</main>
+<dialog id="case" aria-labelledby="caseTitle"><div class="modalhead"><span>Project details</span><button class="circle" aria-label="Close project" id="closeCase"><svg><use href="#close"/></svg></button></div><div id="detail"></div></dialog>
+<dialog id="zoom" aria-label="Enlarged project preview"><button class="circle" aria-label="Close image"><svg><use href="#close"/></svg></button><div><img alt="Enlarged report"></div></dialog>
+<noscript>Enable JavaScript for the interactive projects. <a href="churn.pbix">Churn report</a> · <a href="gym.pbix">Gym report</a> · <a href="fifa.pbix">Football report</a></noscript>
+</body></html>
