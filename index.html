@@ -19,6 +19,17 @@
 <meta name="theme-color" content="#062c28"><link rel="preload" href="display.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="zuhayz.webp" as="image"><link rel="stylesheet" href="style.css">
 <script defer src="data.js"></script><script defer src="app.js"></script><script defer src="local.js"></script><script defer src="motion.js"></script>
+<style>
+#credentials{border-top:1px solid #022b2438}
+#credentials h2{max-width:9em}
+#credentials .credential-type{display:flex;align-items:center;gap:9px;margin:0 0 12px;color:var(--green);font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+#credentials .credential-type svg{width:19px;height:19px;flex:none}
+#credentials .textlink{display:inline-flex;margin-top:16px;color:var(--green);border-color:currentColor;font-weight:700;font-size:.94rem;gap:.5rem;padding-bottom:3px}
+#credentials .textlink:hover{color:var(--ink)}
+#credentials .textlink svg{width:16px;height:16px}
+@media(min-width:871px) and (max-width:1080px){.nav nav{gap:1.65vw}}
+@media(max-width:870px){#credentials h2{max-width:none}}
+</style>
 </head>
 <body>
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -31,7 +42,7 @@
 </defs></svg>
 <a href="#projects" class="skip">Skip to projects</a>
 <header><div class="wrap nav">
-<nav id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a></nav>
+<nav id="nav"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#credentials">Credentials</a></nav>
 <a class="outlined" href="#contact">Contact me <svg><use href="#mail"/></svg></a>
 <button id="menu" aria-label="Navigation menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 7h20M2 16h20"/></svg></button>
 </div></header>
@@ -80,6 +91,22 @@
 <div class="entries"><article><h3>B.Sc. (Honours) in Applied Statistics &amp; Data Analytics</h3><p>Mithibai College of Arts, Chauhan Institute of Science<br>University of Mumbai &nbsp; · &nbsp; Mumbai &nbsp; · &nbsp; Completed 2026</p></article>
 <article><h3>HSC in Science <span>89.17%</span></h3><p>Smt. Chandibai Himathmal Mansukhani College<br>Maharashtra Board &nbsp; · &nbsp; Ulhasnagar</p></article>
 <article><h3>SSC <span>85.40%</span></h3><p>Fr. Agnel Multipurpose School and Junior College<br>Maharashtra Board &nbsp; · &nbsp; Ambernath</p></article></div></section>
+<section id="credentials" class="wrap block split" aria-labelledby="credentials-title">
+<h2 id="credentials-title">Courses <em>&amp; credentials</em></h2>
+<div class="entries">
+<article>
+<p class="credential-type"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="6.5"/><path d="m8 14-2 8 6-3 6 3-2-8M9 8.5l2 2 4-4"/></svg>NPTEL Elite certificate</p>
+<h3>Data Analytics with Python</h3>
+<p>IIT Roorkee &nbsp;·&nbsp; January – April 2026 &nbsp;·&nbsp; 12 weeks</p>
+<a class="textlink" href="https://nptel.ac.in/noc/E_Certificate/NOC26CS86S66130155705056571" target="_blank" rel="noopener noreferrer" aria-label="Verify Data Analytics with Python certificate on NPTEL (opens in a new tab)">Verify certificate on NPTEL <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+</article>
+<article>
+<p class="credential-type"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>SWAYAM exam result</p>
+<h3>Data Analysis <span>74/100</span></h3>
+<p>National Testing Agency &nbsp;·&nbsp; June 2026</p>
+</article>
+</div>
+</section>
 <section class="outside"><div class="wrap block">
 <h2>Outside <em>work</em></h2>
 <p>I’ve competed in district-level table tennis and still play football, where teamwork matters as much as individual skill. I also enjoy trekking and outdoor sports.</p>
